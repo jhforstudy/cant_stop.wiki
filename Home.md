@@ -1,1 +1,3 @@
-Welcome to the hello-world wiki!
+공부합시다.
+
+`2021.09.16`
